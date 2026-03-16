@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscrição em Cursos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Sistema de Inscrição em Cursos</h1>
+    <p class="subtitulo">Confira os cursos disponíveis e realize sua inscrição abaixo.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Cursos Disponíveis</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Curso</th>
+            <th>Carga Horária</th>
+            <th>Nível</th>
+            <th>Modalidade</th>
+            <th>Vagas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML e CSS</td>
+            <td>30h</td>
+            <td>Básico</td>
+            <td>Online</td>
+            <td>20</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>40h</td>
+            <td>Intermediário</td>
+            <td>Presencial</td>
+            <td>15</td>
+          </tr>
+          <tr>
+            <td>Banco de Dados</td>
+            <td>35h</td>
+            <td>Intermediário</td>
+            <td>Online</td>
+            <td>10</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Formulário de Inscrição</h2>
+
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend>Dados Pessoais</legend>
+
+          <div class="field">
+            <label for="nome">Nome completo *</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+          </div>
+
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Curso Desejado</legend>
+
+          <div class="field">
+            <label for="curso">Curso *</label>
+            <select id="curso" name="curso" required>
+              <option value="" disabled selected>Selecione um curso...</option>
+              <option value="html-css">HTML e CSS</option>
+              <option value="javascript">JavaScript</option>
+              <option value="banco-de-dados">Banco de Dados</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label>Modalidade *</label>
+            <div class="grupo-opcoes">
+              <label><input type="radio" id="online" name="modalidade" value="online" required> Online</label>
+              <label><input type="radio" id="presencial" name="modalidade" value="presencial"> Presencial</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferências</legend>
+
+          <div class="field">
+            <label>Áreas de interesse</label>
+            <div class="grupo-opcoes">
+              <label><input type="checkbox" id="frontend" name="interesse" value="frontend"> Front-end</label>
+              <label><input type="checkbox" id="backend" name="interesse" value="backend"> Back-end</label>
+              <label><input type="checkbox" id="bd" name="interesse" value="banco-de-dados"> Banco de Dados</label>
+              <label><input type="checkbox" id="ia" name="interesse" value="ia"> Inteligência Artificial</label>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="comentarios">Comentários adicionais</label>
+            <textarea id="comentarios" name="comentarios" placeholder="Deixe alguma observação ou dúvida..."></textarea>
+          </div>
+        </fieldset>
+
+        <button type="submit">Realizar Inscrição</button>
+
+      </form>
+    </section>
+  </main>
+
+  <footer> 
+    <p class="rodape">Tabelas e Formulários em HTML</p> 
+  </footer>
+</body>
+
+</html>
